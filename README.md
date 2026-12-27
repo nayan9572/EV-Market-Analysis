@@ -24,8 +24,8 @@ Python with `pandas`, `numpy`, `matplotlib`, `seaborn`, and `scipy.stats`.
 Download or open the PDF report:
 
 ```bash
-git clone https://github.com/nayan9572/ev-market-analysis.git
-cd ev-market-analysis
+git clone https://github.com/nayan9572/EV-Market-Analysis.git
+cd EV-Market-Analysis
 # Open "Electric Vehicle Data Analysis Project.pdf"
 ```
 
